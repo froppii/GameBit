@@ -1,0 +1,8 @@
+(unit MM)
+(package TL1105BF160Q
+  (type UNDEF)
+  (uver 2)
+  (mountForm default
+    (footprintRef SW_TL1105BF160Q) (spec "default")
+  )
+)

@@ -1,0 +1,354 @@
+
+(ftf
+  (header
+    (version 2.0)
+    (unit DBUNIT)
+  )
+  (TechnologyContainer
+    (technology SnapEDA_Footprint
+      (footprintLayer
+        (layer MetalMask-Top (type METALMASK))
+        (layer Bottom (type CONDUCTIVE))
+        (layer CompArea-Bottom (type COMPAREA))
+        (layer Top (type CONDUCTIVE))
+        (layer Board-Outline-Bottom (type PROHIBIT))
+        (layer Restrict-layer (type PROHIBIT))
+        (layer MetalMask-Bottom (type METALMASK))
+        (layer Silk-Top (type SYMBOLMARK))
+        (layer Milling-Layer (type VARIANTHOLE))
+        (layer Assembly-Bottom (type SYMBOLMARK))
+        (layer Inner (type CONDUCTIVE))
+        (layer Resist-Top (type SOLDERRESIST))
+        (layer UNKNOWN (type UNDEFINED))
+        (layer CompArea-Top (type COMPAREA))
+        (layer Silk-Bottom (type SYMBOLMARK))
+        (layer Resist-Bottom (type SOLDERRESIST))
+        (layer Hole (type HOLE))
+        (layer Assembly-Top (type SYMBOLMARK))
+        (layer Board-Outline-Top (type PROHIBIT))
+      )
+    )
+  )
+  (footprintContainer
+    (commonParameters
+      (dimensionParameters
+        (arrowLength 100000)
+        (textClip NO)
+        (standard JIS)
+        (textFrameOffset 100000)
+        (drawTextFrame NO)
+        (arrowAngle 15.000000)
+        (arrowOffset 100000)
+        (dimAssistOffset 100000)
+        (dotDiameter 100000)
+        (dimLineWidth 10000)
+        (textFrameRange ALL)
+      )
+    )
+    (padstackGroups (padstackGroup default))
+    (pads
+      (Pad TSq10X15
+        (uuser SnapEDA)
+        (utime 2025-08-25-14:43:36)
+        (photo FLASH)
+        (panelUse NO)
+        (geometry
+          (rectangle
+            (pt 0 0)
+            (width 150800)
+            (height 150800)
+            (fillWidth 0)
+          )
+        )
+      )
+      (Pad TSq10X15m10
+        (uuser SnapEDA)
+        (utime 2025-08-25-14:43:36)
+        (photo FLASH)
+        (panelUse NO)
+        (geometry
+          (rectangle
+            (pt 0 0)
+            (width 160800)
+            (height 160800)
+            (fillWidth 0)
+          )
+        )
+      )
+      (Pad TR10X15
+        (uuser SnapEDA)
+        (utime 2025-08-25-14:43:36)
+        (photo FLASH)
+        (panelUse NO)
+        (geometry
+          (circle 75400.0
+            (pt 0 0)
+          )
+        )
+      )
+      (Pad TR10X15m10
+        (uuser SnapEDA)
+        (utime 2025-08-25-14:43:36)
+        (photo FLASH)
+        (panelUse NO)
+        (geometry
+          (circle 75400.0
+            (pt 0 0)
+          )
+        )
+      )
+    )
+    (padstacks
+      (padstack TSq10X15
+        (uuser SnapEDA)
+        (utime 2025-08-25-14:43:36)
+        (panelUse NO)
+        (type PLATED)
+        (throughMode THROUGH)
+        (Hole
+          (footLayer Hole)
+          (geometry
+            (circle 50000 (pt 0 0))
+          )
+        )
+        (padSet
+          (footLayer Top)
+          (connect (pad TSq10X15))
+          (noconnect (pad TSq10X15))
+        )
+        (padSet
+          (footLayer Resist-Top)
+          (connect (pad TSq10X15m10))
+          (noconnect (pad TSq10X15m10))
+        )
+        (padSet
+          (footLayer Resist-Bottom)
+          (connect (pad TSq10X15m10))
+          (noconnect (pad TSq10X15m10))
+        )
+        (padSet
+          (footLayer Bottom)
+          (connect (pad TSq10X15))
+          (noconnect (pad TSq10X15))
+        )
+        (padSet
+          (footLayer Inner)
+          (connect (pad TSq10X15))
+          (noconnect (pad TSq10X15))
+        )
+      )
+      (padstack TR10X15
+        (uuser SnapEDA)
+        (utime 2025-08-25-14:43:36)
+        (panelUse NO)
+        (type PLATED)
+        (throughMode THROUGH)
+        (Hole
+          (footLayer Hole)
+          (geometry
+            (circle 50000 (pt 0 0))
+          )
+        )
+        (padSet
+          (footLayer Top)
+          (connect (pad TR10X15))
+          (noconnect (pad TR10X15))
+        )
+        (padSet
+          (footLayer Resist-Top)
+          (connect (pad TR10X15m10))
+          (noconnect (pad TR10X15m10))
+        )
+        (padSet
+          (footLayer Resist-Bottom)
+          (connect (pad TR10X15m10))
+          (noconnect (pad TR10X15m10))
+        )
+        (padSet
+          (footLayer Bottom)
+          (connect (pad TR10X15))
+          (noconnect (pad TR10X15))
+        )
+        (padSet
+          (footLayer Inner)
+          (connect (pad TR10X15))
+          (noconnect (pad TR10X15))
+        )
+      )
+    )
+    (footprints
+      (footprint SW_TL1105BF160Q
+        (uuser SnapEDA)
+        (utime 2025-08-25-14:43:36)
+        (polarity YES)
+        (paneluse NO)
+        (heelprint
+          (layout
+            (layer
+              (footLayer Assembly-Top)
+              (line
+                (geometry (line (vertex
+                  (pt -300000 300000 (width 12700))
+                  (pt 300000 300000 (width 12700)) ))
+                )
+              )
+            )
+            (layer
+              (footLayer Assembly-Top)
+              (line
+                (geometry (line (vertex
+                  (pt 300000 300000 (width 12700))
+                  (pt 300000 -300000 (width 12700)) ))
+                )
+              )
+            )
+            (layer
+              (footLayer Assembly-Top)
+              (line
+                (geometry (line (vertex
+                  (pt 300000 -300000 (width 12700))
+                  (pt -300000 -300000 (width 12700)) ))
+                )
+              )
+            )
+            (layer
+              (footLayer Assembly-Top)
+              (line
+                (geometry (line (vertex
+                  (pt -300000 -300000 (width 12700))
+                  (pt -300000 300000 (width 12700)) ))
+                )
+              )
+            )
+            (layer
+              (footLayer Silk-Top)
+              (line
+                (geometry (line (vertex
+                  (pt -218250 -300000 (width 12700))
+                  (pt 218250 -300000 (width 12700)) ))
+                )
+              )
+            )
+            (layer
+              (footLayer Silk-Top)
+              (line
+                (geometry (line (vertex
+                  (pt -218250 300000 (width 12700))
+                  (pt 218250 300000 (width 12700)) ))
+                )
+              )
+            )
+            (layer
+              (footLayer Silk-Top)
+              (line
+                (geometry (line (vertex
+                  (pt -300000 118250 (width 12700))
+                  (pt -300000 -118250 (width 12700)) ))
+                )
+              )
+            )
+            (layer
+              (footLayer Silk-Top)
+              (line
+                (geometry (line (vertex
+                  (pt 300000 118250 (width 12700))
+                  (pt 300000 -118250 (width 12700)) ))
+                )
+              )
+            )
+            (layer
+              (footLayer Silk-Top)
+              (line
+                (geometry (line (vertex
+                  (arc CW
+                    (r 10000)
+                    (begin ( pt -475000 -215000 (width 20000)))
+                    (center 0 0)
+                    (end ( pt -475000 -215000 (width 20000)))
+                  ) ))
+                )
+              )
+            )
+            (layer
+              (footLayer Assembly-Top)
+              (line
+                (geometry (line (vertex
+                  (arc CW
+                    (r 10000)
+                    (begin ( pt -475000 -215000 (width 20000)))
+                    (center 0 0)
+                    (end ( pt -475000 -215000 (width 20000)))
+                  ) ))
+                )
+              )
+            )
+            (layer
+              (footLayer CompArea-Top)
+              (area
+                (geometry (surface
+                  (outlineWidth 0)
+                  (fillWidth 0) (vertex
+                  (pt -425399 -325400)
+                  (pt -425399 325400)
+                  (pt 425399 325400)
+                  (pt 425399 -325400)
+                  (pt -425399 -325400) ))
+                )
+              )
+            )
+          )
+        )
+        (toeprint
+          (pin 1
+            (pt -325000 -225000)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -325000 -225000)
+                  (angle 0)
+                  (padstackGroup default (padstack TSq10X15))
+                )
+              )
+            )
+          )
+          (pin 2
+            (pt 325000 -225000)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 325000 -225000)
+                  (angle 0)
+                  (padstackGroup default (padstack TR10X15))
+                )
+              )
+            )
+          )
+          (pin 3
+            (pt -325000 225000)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -325000 225000)
+                  (angle 0)
+                  (padstackGroup default (padstack TR10X15))
+                )
+              )
+            )
+          )
+          (pin 4
+            (pt 325000 225000)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 325000 225000)
+                  (angle 0)
+                  (padstackGroup default (padstack TR10X15))
+                )
+              )
+            )
+          )
+        )
+      )
+    )
+  )
+)
